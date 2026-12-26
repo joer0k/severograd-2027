@@ -1,14 +1,14 @@
 <!doctype html><html lang="ru">
-<script type="module" crossorigin src="./assets/index-DJfEC28U.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-DmnHtwg8.css">
+<script type="module" crossorigin src="./assets/index-BXzf02IO.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-E6Vizlu8.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Операция Новый год 2027</title>
 <header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
-<main><section><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
+<main><section><div id="workInfo" hidden><div id="workNote"></div><button id="hand">Поделиться решением</button><button id="addAnswer">Сохранить работу</button><button id="workDesk">Кабинет</button></div><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
 <aside><nav><b>main.py</b><button data-mix>Звук</button><button id="reset">Исходный код</button></nav>
 <div id="editor"></div><div id="bar"><button id="run">▶ Запуск</button><button id="stop">Стоп</button><button id="step">Шаг</button><button id="replay">Повтор</button><button id="field">Сброс поля</button><select id="speed"><option value=".5">×½</option><option selected value="1">×1</option><option>2</option><option>4</option><option>16</option><option value="9999">Мигом</option></select></div>
 <pre id="log"></pre><div id="status"></div><button hidden id="next">Дальше →</button></aside></main>
 <div id="town" hidden>
-<div id="skyline"><button id="profile"></button><button data-mix id="townSound">Звук</button><canvas id="vista" width="640" height="360"></canvas>
+<div id="skyline"><button id="teach">Преподаватель</button><button id="profile"></button><button data-mix id="townSound">Звук</button><canvas id="vista" width="640" height="360"></canvas>
 <div id="intro">
 <div class="date">31 ДЕКАБРЯ　✦　СЕВЕРОГРАД</div>
 <h1>ОПЕРАЦИЯ<br><span>НОВЫЙ ГОД</span><br><em>2027</em></h1>
@@ -35,4 +35,39 @@
 <div class="scrollTable"><table><thead><tr><th>Миссия</th><th>Лучшее</th><th>Запуски</th><th>Успехи</th><th>Результат</th></tr></thead><tbody id="historyRows"></tbody></table></div>
 <p class="fine">Прогресс хранится в этом браузере. За прежние прохождения начислена первая звезда. Запуски и результаты учитываются с момента обновления. Повтор анимации не считается запуском.</p>
 <h3>Достижения</h3><div id="badges"></div></dialog>
+<dialog id="desk" class="school">
+<div class="deskHead"><strong>Кабинет преподавателя</strong><button id="leave">В игру</button></div>
+<nav><button id="create">Конструктор</button><button id="saved">Мои задания</button><button id="answers">Работы учеников</button></nav>
+<div id="builder">
+<div class="deskGrid">
+<div>
+<label>Шаблон<select id="template"></select></label>
+<label>Название<input id="lessonName" maxlength="70"></label>
+<div id="params"></div>
+<div id="yardTools">
+<div id="brush"></div><div id="board"></div>
+<small>Старт внизу слева. Выбери инструмент и нажимай на клетки. Цифры показывают глубину снега. Проверяется доступность снега. Лимит шагов проверь своим решением.</small>
+</div>
+</div>
+<div>
+<b>Автоматическая проверка</b><p id="objective"></p><small>Проверяй присланный код перед запуском. Работай с заданиями и ответами знакомых участников.</small>
+<label>Комментарий к заданию<textarea id="comment" maxlength="800" rows="3" placeholder="Например, реши задачу с помощью вложенных циклов"></textarea></label>
+<label>Начальный код Python<textarea id="starter" rows="6" maxlength="5000" spellcheck="false"></textarea></label>
+<label>Подсказка (необязательно)<textarea rows="2" id="clue" maxlength="400"></textarea></label>
+<small>Комментарий и ограничения по стилю кода проверяет преподаватель. Доступны команды выбранной локации.</small>
+</div></div>
+<div class="deskActions"><button id="tryTask">Проверить в игре</button><button class="accent" id="makeTask">Сохранить и получить ссылку</button></div>
+</div>
+<div id="catalog" hidden><div id="receive"><p>Ученик возвращает ссылку или файл через ваш чат. Открой ссылку или вставь её ниже. В журнал попадают только сохранённые вручную работы.</p><input id="inLink" placeholder="Ссылка ученика"><button id="readLink">Открыть ответ</button></div>
+<label>Открыть файл задания или ответа<input id="inFile" type="file" accept=".json"></label><input id="findWork" placeholder="Поиск по заданию или псевдониму"><p id="caption"></p><div id="library"></div>
+<small>Кабинет хранится в этом браузере. На общем компьютере используй отдельный профиль браузера для каждого человека.</small></div>
+<p class="notice" id="deskError" role="alert"></p>
+</dialog>
+<dialog id="shareBox" class="school">
+<div class="deskHead"><strong id="sendTitle"></strong><button id="cancelShare">Закрыть</button></div>
+<div id="studentForm"><label>Псевдоним<input id="alias" maxlength="32" placeholder="Например, Север"></label>
+<p id="summary"></p><small>В ответ войдут задание, твой код, псевдоним и статистика только этого задания. Ответ увидит каждый, у кого есть ссылка или файл. Не добавляй личные данные.</small>
+<button id="prepareAnswer" class="accent">Подготовить ответ</button></div>
+<div id="outgoing"><p id="sendHelp"></p><textarea id="outLink" readonly rows="3"></textarea>
+<div class="deskActions"><button id="copyLink" class="accent">Копировать ссылку</button><button id="download">Скачать JSON</button></div></div><p id="shareNote" role="status"></p></dialog>
 <footer>Сделал Никита @joerokkk　<a href="https://t.me/joerokkk" target="_blank">Telegram</a>　<a href="https://www.tiktok.com/@joerokkk" target="_blank">TikTok</a></footer></html>
