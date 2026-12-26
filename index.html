@@ -1,14 +1,14 @@
 <!doctype html><html lang="ru">
-<script type="module" crossorigin src="./assets/index-Lc6Y0-I1.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-hRQEq9Fh.css">
+<script type="module" crossorigin src="./assets/index-DJfEC28U.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-DmnHtwg8.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Операция Новый год 2027</title>
-<header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><span id="score"></span><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
-<main><section><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
+<header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
+<main><section><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
 <aside><nav><b>main.py</b><button data-mix>Звук</button><button id="reset">Исходный код</button></nav>
 <div id="editor"></div><div id="bar"><button id="run">▶ Запуск</button><button id="stop">Стоп</button><button id="step">Шаг</button><button id="replay">Повтор</button><button id="field">Сброс поля</button><select id="speed"><option value=".5">×½</option><option selected value="1">×1</option><option>2</option><option>4</option><option>16</option><option value="9999">Мигом</option></select></div>
 <pre id="log"></pre><div id="status"></div><button hidden id="next">Дальше →</button></aside></main>
 <div id="town" hidden>
-<div id="skyline"><button data-mix id="townSound">Звук</button><canvas id="vista" width="640" height="360"></canvas>
+<div id="skyline"><button id="profile"></button><button data-mix id="townSound">Звук</button><canvas id="vista" width="640" height="360"></canvas>
 <div id="intro">
 <div class="date">31 ДЕКАБРЯ　✦　СЕВЕРОГРАД</div>
 <h1>ОПЕРАЦИЯ<br><span>НОВЫЙ ГОД</span><br><em>2027</em></h1>
@@ -29,4 +29,10 @@
 <div><label for="music">Музыка</label><input id="music" type="range"><output id="musicValue"></output><button aria-label="Переключить музыку" id="musicMute"></button></div>
 <div><label for="fx">Эффекты</label><input id="fx" type="range"><output id="fxValue"></output><button aria-label="Переключить эффекты" id="fxMute"></button></div>
 <p id="mixInfo">Настройки сохраняются в этом браузере.</p><button id="mixClose">Готово</button></dialog>
+<dialog id="stats" aria-label="Профиль ученика">
+<div class="statsHead"><strong>Дневник Северограда</strong><b id="statsTotal"></b><button id="statsClose">Закрыть</button></div>
+<p id="statsLine"></p>
+<div class="scrollTable"><table><thead><tr><th>Миссия</th><th>Лучшее</th><th>Запуски</th><th>Успехи</th><th>Результат</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+<p class="fine">Прогресс хранится в этом браузере. За прежние прохождения начислена первая звезда. Запуски и результаты учитываются с момента обновления. Повтор анимации не считается запуском.</p>
+<h3>Достижения</h3><div id="badges"></div></dialog>
 <footer>Сделал Никита @joerokkk　<a href="https://t.me/joerokkk" target="_blank">Telegram</a>　<a href="https://www.tiktok.com/@joerokkk" target="_blank">TikTok</a></footer></html>
