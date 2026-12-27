@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru">
-<script type="module" crossorigin src="./assets/index-CYHXA39S.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-eMDpxLaX.css">
+<script type="module" crossorigin src="./assets/index-CWbM_sgm.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-tQfbS_oS.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Операция Новый год 2027</title>
 <div id="campaignBar" hidden><span id="campState">Передача выключена</span> <button id="campToggle">Подключиться</button></div>
 <dialog id="campDialog" class="school"><h2>Онлайн-кампания · 10 миссий</h2>
@@ -8,14 +8,14 @@
 <p>Личная игра хранится отдельно. Не вводи пароли и личные данные. Остановить передачу можно сверху в любой миссии. Уже отправленные работы останутся у преподавателя.</p>
 <label>Псевдоним<input id="campName" maxlength="32" placeholder="Например, Север"></label><p id="campInfo" role="status"></p>
 <div class="deskActions"><button id="campLocal">Играть без передачи</button><button id="campJoin" class="accent">Подключиться и передавать код</button></div></dialog>
-<header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
+<header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
 <main><section><div id="workInfo" hidden><div id="livePanel" hidden><b>Онлайн-урок</b>
 <div id="liveStart"><small>После подключения преподаватель видит твой код, псевдоним и статистику этого задания. Данные хранятся в Cloudflare до 30 дней с создания урока. Не вводи личные данные и пароли. Один профиль браузера — одна работа.</small>
 <div><input id="liveName" maxlength="32" placeholder="Твой псевдоним"><button id="joinLive">Подключиться и передавать код</button></div></div>
-<span id="liveState" role="status"></span> <button id="liveStop" hidden>Остановить передачу</button></div><div id="workNote"></div><button id="hand">Поделиться решением</button><button id="addAnswer">Сохранить работу</button><button id="workDesk">Кабинет</button></div><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
+<span id="liveState" role="status"></span> <button id="liveStop" hidden>Остановить передачу</button></div><div id="workNote"></div><button id="hand">Поделиться решением</button><button id="addAnswer">Сохранить работу</button><button id="workDesk">Кабинет</button></div><div id="scene"><canvas width="480" height="300"></canvas><button id="expand" title="Развернуть сцену" aria-label="Развернуть сцену">⤢</button></div><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
 <aside><nav><b>main.py</b><button data-mix>Звук</button><button id="reset">Исходный код</button></nav>
 <div id="editor"></div><div id="bar"><button id="run">▶ Запуск</button><button id="stop">Стоп</button><button id="step">Шаг</button><button id="replay">Повтор</button><button id="field">Сброс поля</button><select id="speed"><option value=".5">×½</option><option selected value="1">×1</option><option>2</option><option>4</option><option>16</option><option value="9999">Мигом</option></select></div>
-<pre id="log"></pre><div id="status"></div><button hidden id="next">Дальше →</button></aside></main>
+<pre id="log"></pre><div id="status"></div><button hidden id="next">На карту →</button></aside></main>
 <div id="town" hidden>
 <div id="skyline"><button id="teach">Преподаватель</button><button id="profile"></button><button data-mix id="townSound">Звук</button><canvas id="vista" width="640" height="360"></canvas>
 <div id="intro">
@@ -26,9 +26,10 @@
 <div id="cinema"><button id="opening">Вступление</button><button id="ending" hidden>Финал</button></div>
 </div>
 <div id="mapNav"><button id="back">← Меню</button><strong>Североград</strong><span id="count"></span></div>
-<div id="pins"></div>
+<div id="district"><canvas id="atlas"></canvas><div id="pins"></div></div>
+<div id="camera"><span>Тяни карту · Колесо или ↑ ↓</span><button id="far" aria-label="Отдалить">−</button><button id="overview" title="Весь город">100%</button><button id="near" aria-label="Приблизить">+</button></div>
 </div>
-<div id="tray"><div><b id="zone"></b><div id="detail"></div></div><div id="missions"></div></div>
+<div id="tray" hidden><button id="dismiss" aria-label="Закрыть список миссий">×</button><div><b id="zone"></b><div id="detail"></div></div><div id="missions"></div></div>
 </div>
 <dialog id="story" aria-labelledby="speaker">
 <div id="stage"><canvas id="film" width="640" height="300"></canvas><div id="stamp"></div><button id="skip">Пропустить · Esc</button><div id="greeting">С Новым 2027 годом!</div></div>
