@@ -1,7 +1,13 @@
 <!doctype html><html lang="ru">
-<script type="module" crossorigin src="./assets/index-kMfdEdIO.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-3DN6Fy-6.css">
+<script type="module" crossorigin src="./assets/index-CYHXA39S.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-eMDpxLaX.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Операция Новый год 2027</title>
+<div id="campaignBar" hidden><span id="campState">Передача выключена</span> <button id="campToggle">Подключиться</button></div>
+<dialog id="campDialog" class="school"><h2>Онлайн-кампания · 10 миссий</h2>
+<p>Преподаватель увидит текущий уровень, код всех заданий этой кампании, последние и лучшие решения, звёзды, запуски, ошибки, подсказки и время на экране миссии. Данные хранятся в Cloudflare до 30 дней с создания урока.</p>
+<p>Личная игра хранится отдельно. Не вводи пароли и личные данные. Остановить передачу можно сверху в любой миссии. Уже отправленные работы останутся у преподавателя.</p>
+<label>Псевдоним<input id="campName" maxlength="32" placeholder="Например, Север"></label><p id="campInfo" role="status"></p>
+<div class="deskActions"><button id="campLocal">Играть без передачи</button><button id="campJoin" class="accent">Подключиться и передавать код</button></div></dialog>
 <header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
 <main><section><div id="workInfo" hidden><div id="livePanel" hidden><b>Онлайн-урок</b>
 <div id="liveStart"><small>После подключения преподаватель видит твой код, псевдоним и статистику этого задания. Данные хранятся в Cloudflare до 30 дней с создания урока. Не вводи личные данные и пароли. Один профиль браузера — одна работа.</small>
@@ -40,7 +46,7 @@
 <h3>Достижения</h3><div id="badges"></div></dialog>
 <dialog id="desk" class="school">
 <div class="deskHead"><strong>Кабинет преподавателя</strong><button id="leave">В игру</button></div>
-<nav><button id="create">Конструктор</button><button id="saved">Мои задания</button><button id="answers">Работы учеников</button><a class="online" href="https://severograd-class.ryabokon-niki08.workers.dev/" target="_blank" rel="noopener noreferrer">Онлайн-кабинет ↗</a></nav>
+<nav><button id="create">Конструктор</button><button id="saved">Мои задания</button><button id="answers">Работы учеников</button><a class="online" href="https://severograd-class.ryabokon-niki08.workers.dev/#campaign" target="_blank" rel="noopener noreferrer">Вся кампания ↗</a><a class="online" href="https://severograd-class.ryabokon-niki08.workers.dev/" target="_blank" rel="noopener noreferrer">Онлайн-кабинет ↗</a></nav>
 <div id="builder">
 <div class="deskGrid">
 <div>
