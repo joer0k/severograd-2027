@@ -1,9 +1,12 @@
 <!doctype html><html lang="ru">
-<script type="module" crossorigin src="./assets/index-BXzf02IO.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-E6Vizlu8.css">
+<script type="module" crossorigin src="./assets/index-kMfdEdIO.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-3DN6Fy-6.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Операция Новый год 2027</title>
 <header><strong>ОПЕРАЦИЯ <b>НОВЫЙ ГОД 2027</b></strong><button id="toMap">Карта города</button><select id="levels"></select><button id="score"></button><button id="vertical">Режим 9:16</button><button id="full">⛶</button></header>
-<main><section><div id="workInfo" hidden><div id="workNote"></div><button id="hand">Поделиться решением</button><button id="addAnswer">Сохранить работу</button><button id="workDesk">Кабинет</button></div><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
+<main><section><div id="workInfo" hidden><div id="livePanel" hidden><b>Онлайн-урок</b>
+<div id="liveStart"><small>После подключения преподаватель видит твой код, псевдоним и статистику этого задания. Данные хранятся в Cloudflare до 30 дней с создания урока. Не вводи личные данные и пароли. Один профиль браузера — одна работа.</small>
+<div><input id="liveName" maxlength="32" placeholder="Твой псевдоним"><button id="joinLive">Подключиться и передавать код</button></div></div>
+<span id="liveState" role="status"></span> <button id="liveStop" hidden>Остановить передачу</button></div><div id="workNote"></div><button id="hand">Поделиться решением</button><button id="addAnswer">Сохранить работу</button><button id="workDesk">Кабинет</button></div><canvas width="480" height="300"></canvas><article><small id="city"></small><h2></h2><button id="talk">Байт · На связи</button><p id="task"></p><details id="goals"><summary id="rating"></summary><p id="criteria"></p></details><details open><summary>Команды Python</summary><p id="docs"></p></details><details id="help"><summary>Подсказка</summary><p id="hint"></p></details></article></section>
 <aside><nav><b>main.py</b><button data-mix>Звук</button><button id="reset">Исходный код</button></nav>
 <div id="editor"></div><div id="bar"><button id="run">▶ Запуск</button><button id="stop">Стоп</button><button id="step">Шаг</button><button id="replay">Повтор</button><button id="field">Сброс поля</button><select id="speed"><option value=".5">×½</option><option selected value="1">×1</option><option>2</option><option>4</option><option>16</option><option value="9999">Мигом</option></select></div>
 <pre id="log"></pre><div id="status"></div><button hidden id="next">Дальше →</button></aside></main>
@@ -37,7 +40,7 @@
 <h3>Достижения</h3><div id="badges"></div></dialog>
 <dialog id="desk" class="school">
 <div class="deskHead"><strong>Кабинет преподавателя</strong><button id="leave">В игру</button></div>
-<nav><button id="create">Конструктор</button><button id="saved">Мои задания</button><button id="answers">Работы учеников</button></nav>
+<nav><button id="create">Конструктор</button><button id="saved">Мои задания</button><button id="answers">Работы учеников</button><a class="online" href="https://severograd-class.ryabokon-niki08.workers.dev/" target="_blank" rel="noopener noreferrer">Онлайн-кабинет ↗</a></nav>
 <div id="builder">
 <div class="deskGrid">
 <div>
@@ -56,9 +59,9 @@
 <label>Подсказка (необязательно)<textarea rows="2" id="clue" maxlength="400"></textarea></label>
 <small>Комментарий и ограничения по стилю кода проверяет преподаватель. Доступны команды выбранной локации.</small>
 </div></div>
-<div class="deskActions"><button id="tryTask">Проверить в игре</button><button class="accent" id="makeTask">Сохранить и получить ссылку</button></div>
+<div class="deskActions"><button id="startOnline" class="accent">Провести онлайн ↗</button><button id="tryTask">Проверить в игре</button><button class="accent" id="makeTask">Сохранить и получить ссылку</button></div>
 </div>
-<div id="catalog" hidden><div id="receive"><p>Ученик возвращает ссылку или файл через ваш чат. Открой ссылку или вставь её ниже. В журнал попадают только сохранённые вручную работы.</p><input id="inLink" placeholder="Ссылка ученика"><button id="readLink">Открыть ответ</button></div>
+<div id="catalog" hidden><div id="receive"><p>Здесь собраны работы, присланные вручную. Автоматические обновления доступны в онлайн-кабинете. Открой ссылку или вставь её ниже. В журнал попадают только сохранённые вручную работы.</p><input id="inLink" placeholder="Ссылка ученика"><button id="readLink">Открыть ответ</button></div>
 <label>Открыть файл задания или ответа<input id="inFile" type="file" accept=".json"></label><input id="findWork" placeholder="Поиск по заданию или псевдониму"><p id="caption"></p><div id="library"></div>
 <small>Кабинет хранится в этом браузере. На общем компьютере используй отдельный профиль браузера для каждого человека.</small></div>
 <p class="notice" id="deskError" role="alert"></p>
